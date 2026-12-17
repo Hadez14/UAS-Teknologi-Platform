@@ -1,0 +1,9 @@
+services:
+  web-mahasiswa:
+    build: .
+    container_name: web-mahasiswa-app
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - MAHASISWA_PORT=3000
